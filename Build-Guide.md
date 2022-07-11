@@ -1,0 +1,1 @@
+Here is a step-by-step guide on how I built my Pico Quiz Box. This is not a one-size-fits-all guide, but the basics will remain the same for nearly every variation that can be created. 
