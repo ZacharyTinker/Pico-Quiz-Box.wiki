@@ -1,6 +1,8 @@
 Here is a list of the resources you will need and where you can buy them. At the time of writing, a Pico Quiz Box and 12 handheld buzzers cost less than $90 to build. 
 
-## Amazon [https://www.amazon.com]
+## Amazon 
+https://www.amazon.com
+
 **Momentary Push Button Switches x13**
 * https://www.amazon.com/dp/B07F24Y1TB (Set of 15)
 
@@ -15,14 +17,18 @@ Here is a list of the resources you will need and where you can buy them. At the
 
 
 
-## Adafruit [https://www.adafruit.com]
+## Adafruit 
+https://www.adafruit.com
+
 **Raspberry Pi Pico RP2040 x1**
 * https://www.adafruit.com/product/4864
 (can be purchased from Amazon at a higher cost)
 
 
 
-## MyCableMart [https://www.mycablemart.com]
+## MyCableMart 
+https://www.mycablemart.com
+
 **Keystone Jack Insert/Punch-down Cat5e RJ45 x12**
 * https://www.mycablemart.com/store/cart.php?m=product_detail&p=9308 
 * https://www.mycablemart.com/store/cart.php?m=product_detail&p=9307
