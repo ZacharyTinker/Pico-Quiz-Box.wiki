@@ -1,4 +1,4 @@
-Here is a list of the resources you will need and where you can buy them. At the time of writing, a Pico Quiz Box and 12 handheld buzzers cost less than $90 to build. 
+Here is a list of the resources you will need and where you can buy them. At the time of this writing, a Pico Quiz Box and 12 handheld buzzers cost less than $90 to build. 
 
 ## Amazon 
 https://www.amazon.com
@@ -12,8 +12,9 @@ https://www.amazon.com
 **LEDs (x13)**
 * https://www.amazon.com/dp/B073QMYKDM (450pcs / 90pcs/color)
 
-**Hookup Wire**
-* https://www.amazon.com/dp/B088KQFHV7
+**24 Gauge Hookup Wire**
+* https://www.amazon.com/dp/B087TJNJZS/
+> I highly recommend getting stranded hookup wires as opposed to solid core hookup wires. The flexibility of stranded wires makes a dramatic difference when assembling the Pico Box.
 
 
 
@@ -57,4 +58,4 @@ https://www.mycablemart.com
 * https://www.adafruit.com/product/5525 (Pico H pre-soldered)
 * https://www.adafruit.com/product/4883 (unsoldered)
 
-> Using a Raspbery Pi with Headers (either pre-soldered or soldered yourself) and a breadboard creates an easy method for building your first Pico Quiz Box. The breadboard creates a solid tool-less platform for connecting the Raspberry Pi Pico to the LEDs and Buttons. A breadboard is not meant to be used permanently, but is a great place to start!
+> Using a Raspberry Pi with Headers (either pre-soldered or soldered yourself) and a breadboard creates an easy method for building your first Pico Quiz Box. The breadboard creates a solid toolless platform for connecting the Raspberry Pi Pico to the LEDs and Buttons. A breadboard is not meant to be used permanently but is a wonderful place to start!
