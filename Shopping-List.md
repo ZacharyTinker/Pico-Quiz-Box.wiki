@@ -53,8 +53,8 @@ https://www.mycablemart.com
 * https://www.amazon.com/dp/B07PCJP9DY
 
 **Optional: Screw Terminal Block Breakout Module**
-* https://www.amazon.com/dp/B08YN7R6JT
-* https://www.amazon.com/dp/B094NLY2SN
+* https://www.amazon.com/dp/B08YN7R6JT / https://www.adafruit.com/product/5096
+* https://www.amazon.com/dp/B094NLY2SN / https://www.adafruit.com/product/5095
 * https://www.amazon.com/dp/B091F7YSCD
 
 **Optional: Raspberry Pi Pico Variants**
