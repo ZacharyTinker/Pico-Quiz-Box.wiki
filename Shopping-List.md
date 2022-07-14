@@ -52,7 +52,12 @@ https://www.mycablemart.com
 * https://www.adafruit.com/product/5422
 * https://www.amazon.com/dp/B07PCJP9DY
 
-**Optional: Raspberry Pi Pico - Pico with Headers**
+**Optional: Screw Terminal Block Breakout Module**
+* https://www.amazon.com/dp/B08YN7R6JT
+* https://www.amazon.com/dp/B094NLY2SN
+* https://www.amazon.com/dp/B091F7YSCD
+
+**Optional: Raspberry Pi Pico Variants**
 * https://www.adafruit.com/product/5525 (Pico H pre-soldered)
 * https://www.adafruit.com/product/4883 (unsoldered)
 > Using a Raspberry Pi with Headers (either pre-soldered or soldered yourself) and a breadboard creates an easy method for building your first Pico Quiz Box. The breadboard creates a solid toolless platform for connecting the Raspberry Pi Pico to the LEDs and Buttons. A breadboard is not meant to be used permanently but is a wonderful place to start!
