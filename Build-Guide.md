@@ -75,4 +75,38 @@ Using a separate wire for each LED, on the long leg, solder on a wire long enoug
 
 # Step 5: Connect to the Pico
 
-Using the diagram below, make 
+Using the diagram below, make the following connections.
+
+**Red Team**
+* Button 1: GPIO #1
+* Led 1: GPIO #13
+* Button 2: GPIO #2
+* Led 2: GPIO #14
+* Button 3: GPIO #3
+* Led 3: GPIO #15
+* Button 4: GPIO #4
+* Led 4: GPIO #16
+
+**White Team**
+* Button 1: GPIO #5
+* Led 1: GPIO #17
+* Button 2: GPIO #6
+* Led 2: GPIO #18
+* Button 3: GPIO #7
+* Led 3: GPIO #19
+* Button 4: GPIO #8
+* Led 4: GPIO #20
+
+**Blue Team**
+* Button 1: GPIO #9
+* Led 1: GPIO #21
+* Button 2: GPIO #10
+* Led 2: GPIO #22
+* Button 3: GPIO #11
+* Led 3: GPIO #26
+* Button 4: GPIO #12
+* Led 4: GPIO #27
+
+**Quiz Master**
+* Quiz Master Reset Button: GPIO #0
+* Quiz Master Indicator Light: GPIO #28
