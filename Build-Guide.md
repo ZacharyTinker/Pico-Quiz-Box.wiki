@@ -20,7 +20,7 @@ Check out the **Shopping List page** to see a full list of the components you wi
 * LEDs
 * Momentary Switches (Push buttons)
 * 12-Port Keystone Plate
-* RJ45 Punch down Keystone Jack Insert
+* RJ45 Punch-down Keystone Jack Insert
 * RJ45 Connector
 * Cat5e Cable
 * Breadboard or Terminal Block Breakout Module Board
@@ -28,17 +28,21 @@ Check out the **Shopping List page** to see a full list of the components you wi
 * Container/Box
 
 # Step 2: Prep your Container Box
+This step depends mainly on the box that you choose. To prep your box, you will need to cut a hole for the Quiz Master reset button, 13 holes for LEDs [12 for quizzers and 1 for the reset state], and a cutout for the keystone plate and housing and holes for the screws. 
 
+The LEDs linked in the shopping list are 5mm and fit nicely when a 5mm drill bit is used. For the Quiz Master reset button, a 12mm spade bit fits the listed buttons. The key plate can be cut in a variety of ways. Using a Dremel, router, or rotary blade worked out nicely. You may also want to drill a hole to allow a charging cable to pass through the box. This size should vary based on your cord. 
+
+You will also want to determine where you will place the Raspberry Pi Pico so that you can determine how long you will need to cut some of the wirings.
 
 # Step 3: Assemble RJ45 Keystone and Jacks
 
 **1. Layout your tools and components.**
 
-You will need: 12 RJ45 Punch down Keystone Jack Inserts, 1 12-Port Keystone Plate, punch down tool, hookup wire, and a screwdriver depending on the style of keystone plate you purchased. 
+You will need: 12 RJ45 Punch-down Keystone Jack Inserts, 1 12-Port Keystone Plate, a punch-down tool, hookup wire, and a screwdriver depending on the style of keystone plate you purchased. 
 
 **2. Assemble RJ45 Jacks**
 
-Using your punch down tool, connect two wires from your hookup wire kit to the solid orange and the striped white and orange pins on the RJ45 Keystone Jacks. The solid orange wire on each jack will connect to a unique location your Raspberry Pi Pico later in this tutorial. The striped wire will also connect to the Pico, but will all end up in the same location. I recommend using 1 single wire that snakes between the jacks if possible. Otherwise, make sure all the striped wires meet at some point.
+Using your punch-down tool, connect two wires from your hookup wire kit to the solid orange and the striped white and orange pins on the RJ45 Keystone Jacks. The solid orange wire on each jack will connect to a unique location of your Raspberry Pi Pico later in this tutorial. The striped wire will also connect to the Pico, but will all end up in the same location. I recommend using 1 single wire that snakes between the jacks if possible. Otherwise, make sure all the striped wires meet at some point.
  
 CableMatters has a great tutorial on how to wire a keystone jack.
 https://www.cablematters.com/blog/Networking/how-to-wire-a-keystone-jack
@@ -58,7 +62,17 @@ _Source: https://www.cablematters.com/blog/Networking/how-to-wire-a-keystone-jac
 
 Insert all 12 wired keystones into the keystone plate. You can find a tutorial on how to do this at https://infinity-cable-products.com/blogs/diy/attach-keystone-jack-to-wall-plate 
 
-**Keep track of which wire goes to the solid orange pin and which goes to striped orange and white pin. You will also want a way to track which wire goes to which jack.**
-
+**Keep track of which wire goes to the solid orange pin and which goes to the striped orange and white pin. You will also want a way to track which wire goes to which jack.**
 
 # Step 4: Solder in the LEDs
+Press fit the LEDs into the box if you have not done so already. You will notice that the "legs" on the LEDs are two different sizes. A short leg and a long leg. Facing the LEDs in the same direction based on the legs will be helpful. 
+
+Using a single strand of wiring, solder each of the short legs together. This wire will connect to a ground pin on the Raspberry Pi Pico so be sure to cut the wire long enough so it can reach without being pulled taunt. 
+
+Using a separate wire for each LED, on the long leg, solder on a wire long enough so it can reach without being pulled taunt. These wires will be connected to unique pins on the Raspberry Pi Pico. 
+
+### _Once all of your LEDs have been soldered into place and the keystone plate is assembled, attach the keystone plate to the box._
+
+# Step 5: Connect to the Pico
+
+Using the diagram below, make 
