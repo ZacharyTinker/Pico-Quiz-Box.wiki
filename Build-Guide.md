@@ -42,7 +42,7 @@ You will need: 12 RJ45 Punch-down Keystone Jack Inserts, 1 12-Port Keystone Plat
 
 **2. Assemble RJ45 Jacks**
 
-Using your punch-down tool, connect two wires from your hookup wire kit to the solid orange and the striped white and orange pins on the RJ45 Keystone Jacks. The solid orange wire on each jack will connect to a unique location of your Raspberry Pi Pico later in this tutorial. The striped wire will also connect to the Pico, but will all end up in the same location. I recommend using 1 single wire that snakes between the jacks if possible. Otherwise, make sure all the striped wires meet at some point.
+Using your punch-down tool, connect two wires from your hookup wire kit to the solid orange and the striped white and orange pins on the RJ45 Keystone Jacks. The solid orange wire on each jack will connect to a unique location of your Raspberry Pi Pico later in this tutorial. The striped wire will also connect to the Pico, but will all end up in the same location. I recommend using 1 single wire that snakes between the jacks if possible. Otherwise, make sure all the striped wires meet at some point. This wire(s) will connect to the 3v3 [Out] pin on the Raspberry Pi Pico so be sure to cut the wire long enough so it can reach without being pulled taut. 
  
 CableMatters has a great tutorial on how to wire a keystone jack.
 https://www.cablematters.com/blog/Networking/how-to-wire-a-keystone-jack
@@ -67,15 +67,15 @@ Insert all 12 wired keystones into the keystone plate. You can find a tutorial o
 # Step 4: Solder in the LEDs
 Press fit the LEDs into the box if you have not done so already. You will notice that the "legs" on the LEDs are two different sizes. A short leg and a long leg. Facing the LEDs in the same direction based on the legs will be helpful. 
 
-Using a single strand of wiring, solder each of the short legs together. This wire will connect to a ground pin on the Raspberry Pi Pico so be sure to cut the wire long enough so it can reach without being pulled taunt. 
+Using a single strand of wiring, solder each of the short legs together. This wire will connect to a ground pin on the Raspberry Pi Pico so be sure to cut the wire long enough so it can reach without being pulled taut. 
 
-Using a separate wire for each LED, on the long leg, solder on a wire long enough so it can reach without being pulled taunt. These wires will be connected to unique pins on the Raspberry Pi Pico. 
+Using a separate wire for each LED, on the long leg, solder on a wire long enough so it can reach without being pulled taut. These wires will be connected to unique pins on the Raspberry Pi Pico. 
 
-### _Once all of your LEDs have been soldered into place and the keystone plate is assembled, attach the keystone plate to the box._
+**_Once all of your LEDs have been soldered into place and the keystone plate is assembled, attach the keystone plate to the box._**
 
 # Step 5: Connect to the Pico
 
-Using the diagram below, make the following connections.
+Using the diagram below, make the following connections. These connections can be made by soldering the lead directly to the Raspberry Pi Pico pins or by using a Terminal Block Breakout Module Board.
 
 **Red Team**
 * Button 1: GPIO #1
@@ -110,3 +110,23 @@ Using the diagram below, make the following connections.
 **Quiz Master**
 * Quiz Master Reset Button: GPIO #0
 * Quiz Master Indicator Light: GPIO #28
+
+![](https://github.com/ZacharyTinker/Pico-Quiz-Box/blob/main/Pico_Quiz_Box_V1.02.png)
+
+# Step 6: Install the Pico-Quiz-Box. 
+
+** 1 Download Files**
+Download the files from GitHub (https://github.com/ZacharyTinker/Pico-Quiz-Box/archive/refs/heads/main.zip) or by going to https://github.com/ZacharyTinker/Pico-Quiz-Box and clicking on the green "Code" button then clicking "Download ZIP"
+
+** 
+
+# Step 7: Final Assembly
+With all of the steps completed above, you are now ready to finish assembling the Pico Quiz Box! 
+
+**1. Attach the Raspberry Pico**
+Secure the Raspberry Pi Pico to the box using any method of your choosing. If using a breadboard, there is often an adhesive backing that could be using to secure the Pico. There are also 4 mounting screw holes on the Pico. If using the screw holes, be sure to not over-tighten the Pico to the box. Doing so could bend the board and potentially damage it. 
+
+**2. Attach the Battery Pack**
+Secure the battery pack to the box using any method of your choosing such as double-sided tape or adhesive. For easy swapping, an adhesive-backed velcro is a great option. Plug the battery pack into the Raspberry Pi Pico. 
+
+** 3. Test the System**
