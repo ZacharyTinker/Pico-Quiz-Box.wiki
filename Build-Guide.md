@@ -115,12 +115,15 @@ Using the diagram below, make the following connections. These connections can b
 
 # Step 6: Install the Pico-Quiz-Box. 
 
-** 1 Download Files**
+**1. Download Files**
 Download the files from GitHub (https://github.com/ZacharyTinker/Pico-Quiz-Box/archive/refs/heads/main.zip) or by going to https://github.com/ZacharyTinker/Pico-Quiz-Box and clicking on the green "Code" button then clicking "Download ZIP"
 
-** 
+**2. Use Thonnny**
 
-# Step 7: Final Assembly
+
+# Step 7: Create Triggers/Buttons**
+
+# Step 8: Final Assembly
 With all of the steps completed above, you are now ready to finish assembling the Pico Quiz Box! 
 
 **1. Attach the Raspberry Pico**
@@ -129,4 +132,5 @@ Secure the Raspberry Pi Pico to the box using any method of your choosing. If us
 **2. Attach the Battery Pack**
 Secure the battery pack to the box using any method of your choosing such as double-sided tape or adhesive. For easy swapping, an adhesive-backed velcro is a great option. Plug the battery pack into the Raspberry Pi Pico. 
 
-** 3. Test the System**
+**3. Test the System**
+Before closing up the box, be sure to test your system. With all of the solder points made, the battery pack charged and plugged into the Pico, and the files loaded you should be able to test your system using  
