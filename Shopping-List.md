@@ -1,4 +1,4 @@
-Here is a list of the resources you will need and where you can buy them. At the time of this writing, a Pico Quiz Box and 12 handheld buzzers cost less than $90 to build. 
+Here is a list of the resources you will need and where you can buy them. At the time of this writing, a Pico Quiz Box and 12 handheld buzzers cost less than $90 to build. If two boxes are built at the same time, the cost per box drops to less than $55. 
 
 ## Amazon 
 https://www.amazon.com
