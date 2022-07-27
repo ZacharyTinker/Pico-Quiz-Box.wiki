@@ -116,12 +116,28 @@ Using the diagram below, make the following connections. These connections can b
 # Step 6: Install the Pico-Quiz-Box. 
 
 **1. Download Files**
+
 Download the files from GitHub (https://github.com/ZacharyTinker/Pico-Quiz-Box/archive/refs/heads/main.zip) or by going to https://github.com/ZacharyTinker/Pico-Quiz-Box and clicking on the green "Code" button then clicking "Download ZIP"
 
 **2. Use Thonnny**
 
+Using Thonny install the files for the Pico Quiz Box onto the Raspberry Pi.
 
 # Step 7: Create Triggers/Buttons**
+Creating the Handbuzzer/Triggers/Buttons for jumping is fairly straight forward. 
+
+**1. Cut Cat5e cable in half**
+
+This creates two cords that can be used to create two hand buzzers. 
+
+**2. Solder on Momentary Switches**
+
+Using the same wiring scheme as above, solder the momentary switch to the wires. 
+
+![](https://m.media-amazon.com/images/I/611YH4YvLbL._AC_SX679_.jpg)
+
+It does not matter which wire goes to which solder point on the switch. Was is important is being consistent.
+
 
 # Step 8: Final Assembly
 With all of the steps completed above, you are now ready to finish assembling the Pico Quiz Box! 
