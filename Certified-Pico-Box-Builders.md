@@ -3,4 +3,4 @@ Unsure if you will be able to build your box? These individuals are able to help
 ### Zachary Tinker
 United States // Michigan
 
-picobox@qzzng.co
+zachary@qzzng.co
